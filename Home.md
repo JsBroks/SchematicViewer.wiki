@@ -1,1 +1,1 @@
-Schematic Viewer is a plugin design for Minecraft spigot servers. It hooks into WorldEdit to help visualize schematic files located in the folder.
+Schematic Viewer is a plugin design for Minecraft spigot servers. It hooks into WorldEdit to help visualize schematic files located in the folders.
